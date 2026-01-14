@@ -1,0 +1,3 @@
+@echo off
+echo Iniciando Protocolo Solo Leveling...
+npm run dev
